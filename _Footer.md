@@ -1,0 +1,1 @@
+UNIVERSAL PLATFORM; APACGAMONDE, All Rights Reserved.
